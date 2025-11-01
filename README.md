@@ -1,5 +1,5 @@
+# 该项目已废弃-测试项目
 # luxunai
-大模型项目
 npm install
 npm run serve
 
