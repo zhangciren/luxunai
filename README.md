@@ -1,4 +1,7 @@
 # luxunai
+大模型项目
+npm install
+npm run serve
 
 ## Project setup
 ```
